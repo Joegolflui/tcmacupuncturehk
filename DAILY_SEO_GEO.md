@@ -24,7 +24,7 @@
    - meta description（~80–110 字，包主題詞同中醫角度）
    - canonical：`https://tcmacupuncturehk.com/articles/YYYYMMDD.html`
    - og 基本：og:title、og:description、og:type=article、og:url、og:image（絕對路徑 `https://tcmacupuncturehk.com/images/YYYYMMDD_cover.jpg`）、og:site_name、og:locale=zh_HK、article:published_time
-   - JSON-LD：一段 `Article`（headline / description / image / datePublished / author=羅綺峰 / publisher=好森體針灸）+ 一段 `FAQPage`。
+   - JSON-LD：一段 `Article`（headline / description / image / datePublished / author=羅醫師 / publisher=好森體針灸）+ 一段 `FAQPage`。
 6. **JSON-LD 同頁面可見文字必須一致**：FAQPage 入面嘅 Q 同 A，逐字同頁面顯示嘅一樣。改咗正文，要同步改 JSON-LD。
 7. **圖**：`<figure>` + alt + figcaption；alt 描述場景，唔好當官方產品圖咁寫。
 8. **文末關注區（`zz-follow`）**：固定有 Instagram @tcm_bone_setting、WhatsApp 9339 4319（wa.me/85293394319）、「中醫跌打針灸面骨矯正中心」。
@@ -37,7 +37,7 @@
 
 ## 四、品牌同風格
 
-- 品牌字句（footer / 關注區照用）：好森體針灸 ｜ 羅綺峰 註冊中醫師 ｜ 中醫跌打針灸面骨矯正中心 ｜ 註冊編號 003702 ｜ 太子柏樹街1號地下B舖 ｜ @tcm_bone_setting
+- 品牌字句（footer / 關注區照用）：好森體針灸 ｜ 羅醫師 註冊中醫師 ｜ 中醫跌打針灸面骨矯正中心 ｜ 註冊編號 003702 ｜ 太子柏樹街1號地下B舖 ｜ @tcm_bone_setting
 - 粉紅色：`#E91E63`（主）、`#C2185B`（深）、`#DB2777`；geo-capsule 左邊框用 `#E91E63`。
 - 字體：Noto Serif TC（標題）+ Noto Sans TC（內文），Google Fonts 照舊。
 - CSS：`out/` 內所有頁面用 `style.css`（同層）；header / footer 骨架沿用舊站（`old_*.html`），只改相對路徑（`out/` 做根，所以係 `index.html` / `articles.html` / `style.css`，唔再係 `../`）。
